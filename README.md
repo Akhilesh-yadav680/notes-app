@@ -1,7 +1,6 @@
 # 📝 Noteify - Notes App with Search
 
 A full stack notes application built with **Flask (Python)** and **React.js**.  
-Live Demo: [https://judgingly-scrounger-gyration.ngrok-free.dev/](https://judgingly-scrounger-gyration.ngrok-free.dev/)
 
 ---
 
@@ -89,13 +88,6 @@ npm start
 ```
 
 Frontend runs on: http://localhost:3001
-
----
-
-## Live Demo
-
-Access the live demo here:  
-🔗 [https://judgingly-scrounger-gyration.ngrok-free.dev/](https://judgingly-scrounger-gyration.ngrok-free.dev/)
 
 ---
 
